@@ -158,11 +158,3 @@ http://localhost:5211/swagger
 
 ---
 
-## Versionamento com Git
-
-```bash
-git init
-git add .
-git commit -m "Projeto inicial - Cinema API"
-git push
-```
